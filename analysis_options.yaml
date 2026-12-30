@@ -1,6 +1,10 @@
 include: package:very_good_analysis/analysis_options.yaml
 
 analyzer:
+  errors:
+    # Temporary workaround until migrating to package:material_ui
+    # (see https://github.com/bramp/brick-timer/issues/1).
+    deprecated_member_use: ignore
   exclude:
     - "**/build/**"
     - "**/*.g.dart"
